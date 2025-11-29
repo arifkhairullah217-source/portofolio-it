@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background-color: #f1f1f8;
+    color: #313133;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.main-header {
+    background-color: rgb(241, 238, 238);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #272525;
+}
+
+.main-header .tombol {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LOGO */
+.logo-group {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-left: 25px;
+}
+
+.logo-group img {
+    width: 40px;       
+    height: auto;
+    border-radius: 50%;
+}
+
+.Judul {
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 600;
+    color: rgb(70, 63, 63);
+    font-family: "Arial";
+}
+
+/* NAV */
+.main-nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin-right: 30px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 4px 6px;
+    transition: color 0.3s ease-in-out;
+}
+
+.main-nav a:hover {
+    color: rgb(22, 212, 22);
+    border-bottom: 3px solid rgb(55, 160, 55);
+}
+
+/* MAIN SECTION */
+.section {
+    background-color: white;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tema {
+    font-size: 70px;
+    font-family: "Arial";
+    border-bottom: white solid 3px;
+}
+
+.Beranda h1 {
+    display: flex;
+    justify-content: center;
+}
+
+.teks-judul {
+    display: flex;
+    font-size: 50px;
+    border-bottom: black solid 4px;
+}
+
+/* ABOUT ME SECTION */
+.section2 {
+    background-color: white;
+    height: 90vh;
+}
+
+.about-me {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* FOTO ABOUT ME */
+.about-me img {
+    width: 230px;   
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    transition: 0.3s ease-in-out;
+}
+
+.about-me img:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 30px rgba(0,0,0,0.15);
+}
+
+.section-teks {
+    width: 45%;
+    margin-left: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* SKILL SECTION */
+.section3 {
+    background-color: white;
+    padding: 60px 0;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    flex-direction: column;
+}
+
+.judul1 {
+    font-size: 40px;
+    font-weight: 600;
+    color: black;
+}
+
+.judul1::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 4px;
+    background: linear-gradient(90deg, blue, orange);
+    margin: 0 auto;
+    border-radius: 4px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* CARD */
+.card1 {
+    background-color: #f5f5f7;
+    padding: 40px;
+    width: 50vh;
+    height: 35vh;
+    border-radius: 20px;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.card1 img{
+    height: 50px;
+    width: 40px;
+}
+
+.card1:hover {
+    background-color: rgb(204, 209, 204);
+    transform: translateY(-10px);
+    box-shadow: grey 0px 20px 30px;
+}
+
+/* ICON SKILL & PORTFOLIO */
+.icon {
+    width: 60px;      /* <<< ICON DIKECILKAN */
+    height: auto;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+/* PORTOFOLIO */
+.section5 {
+    background-color: white;
+    padding: 60px 0;
+    text-align: center;
+    height: 90vh;
+}
+
+/* CONTACT */
+.section6 {
+    background-color: white;
+    height: 100vh;
+    padding: 60px;
+}
+
+.kata {
+    color: black;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.alamat-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.alamat-info {
+    background: linear-gradient(135deg, rgb(213, 213, 255), white);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    width: 500px;
+}
+
+.flex2 img {
+    width: 30px;        /* <<< ICON SOSMED DIKECILKAN */
+    height: 30px;
+}
+
+/* FOOTER */
+.main-footer {
+    padding: 30px 0;
+    text-align: center;
+    font-size: 14px;
+    color: #6e6e73;
+}
